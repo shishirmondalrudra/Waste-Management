@@ -4,68 +4,50 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="ee4935a7-3e42-4298-a562-a4872011be7e" name="Changes" comment="first committ">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/MaintenanceRecord.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/SmartBin.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U1ChangeBinStatusController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U1DashboardController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U1RegisterSmartBinController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U1ViewManageSmartBinsController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U2CreateMaintenanceRecordController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/mahhi/U2DashboardController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U1G1registerSmartBin-view.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U1G2viewManageSmartBins-view.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U1G3changeBinStatus-view.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U1dashboard-view.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U2G1createMaintenanceRecord-view.fxml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/com/example/wastemanagement/mahhi/U2dashboard-view.fxml" afterDir="false" />
+    <list default="true" id="a9710436-b124-4b4f-8247-c20b49ee7722" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/businessRequestController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/businesstrackController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/incomingwasteController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/landfillcapacityController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/business-request.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/business-track.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/incoming-waste.fxml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/view/landfill-capacity.fxml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/mvnw" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/HelloApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/example/wastemanagement/HelloApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/module-info.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="FxmlFile" />
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
-    <option name="RECENT_BRANCH_BY_REPOSITORY">
-      <map>
-        <entry key="$PROJECT_DIR$" value="master" />
-      </map>
-    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
     &quot;state&quot;: &quot;OPEN&quot;,
-    &quot;assignee&quot;: &quot;shishirmondalrudra&quot;
+    &quot;assignee&quot;: &quot;zaid-fahad&quot;
   }
 }</component>
-  <component name="GithubPullRequestsUISettings">{
-  &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/shishirmondalrudra/Waste-Management.git&quot;,
-    &quot;accountId&quot;: &quot;1c02737d-7fdc-4c67-a47f-d87140ee646d&quot;
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/shishirmondalrudra/Waste-Management.git",
+    "accountId": "272d9d98-0488-41eb-943c-86e6d2bb0b73"
   }
-}</component>
-  <component name="MavenImportPreferences">
-    <option name="generalSettings">
-      <MavenGeneralSettings>
-        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
-      </MavenGeneralSettings>
-    </option>
-  </component>
+}]]></component>
   <component name="ProjectColorInfo">{
-  &quot;associatedIndex&quot;: 8
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
 }</component>
-  <component name="ProjectId" id="3K5UUT8Kqt0MarpM6qGqPktj8VF" />
+  <component name="ProjectId" id="3MmBSAzhiob6xAhpUI4q9tTRznq" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -76,45 +58,28 @@
     "Application.Launcher.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "git-widget-placeholder": "mahhi__2430847",
-    "ignore.virus.scanning.warn.message": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "shisir__2431043",
     "kotlin-language-version-configured": "true",
-    "settings.editor.selected.configurable": "preferences.pluginManager"
+    "last_opened_file_path": "C:/Users/user/Downloads/Waste-Management/Waste-Management",
+    "settings.editor.selected.configurable": "advanced.settings",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="ee4935a7-3e42-4298-a562-a4872011be7e" name="Changes" comment="" />
-      <created>1790846937475</created>
+      <changelist id="a9710436-b124-4b4f-8247-c20b49ee7722" name="Changes" comment="" />
+      <created>1795945860085</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1790846937475</updated>
+      <updated>1795945860085</updated>
+      <workItem from="1795945861254" duration="3441000" />
     </task>
-    <task id="LOCAL-00001" summary="first commit">
-      <option name="closed" value="true" />
-      <created>1790846987028</created>
-      <option name="number" value="00001" />
-      <option name="presentableId" value="LOCAL-00001" />
-      <option name="project" value="LOCAL" />
-      <updated>1790846987028</updated>
-    </task>
-    <task id="LOCAL-00002" summary="first committ">
-      <option name="closed" value="true" />
-      <created>1790847073944</created>
-      <option name="number" value="00002" />
-      <option name="presentableId" value="LOCAL-00002" />
-      <option name="project" value="LOCAL" />
-      <updated>1790847073944</updated>
-    </task>
-    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
-  <component name="VcsManagerConfiguration">
-    <MESSAGE value="first commit" />
-    <MESSAGE value="first committ" />
-    <option name="LAST_COMMIT_MESSAGE" value="first committ" />
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>

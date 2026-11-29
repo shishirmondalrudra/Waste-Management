@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="560.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.wastemanagement.businessRequestController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Waste Collection Request Form" />
+      <Label layoutX="30.0" layoutY="60.0" text="Business Address:" />
+      <TextField fx:id="tfBusinessAddress" layoutX="30.0" layoutY="82.0" prefHeight="26.0" prefWidth="250.0" promptText="Enter business address" />
+      <Label layoutX="30.0" layoutY="120.0" text="Waste Type:" />
+      <ComboBox fx:id="cbWasteType" layoutX="30.0" layoutY="142.0" prefHeight="26.0" prefWidth="250.0" promptText="Select waste type" />
+      <Label layoutX="30.0" layoutY="180.0" text="Waste Quantity (Tons):" />
+      <TextField fx:id="tfWasteQuantity" layoutX="30.0" layoutY="202.0" prefHeight="26.0" prefWidth="250.0" promptText="Enter quantity in tons" />
+      <Label layoutX="30.0" layoutY="240.0" text="Preferred Collection Date:" />
+      <DatePicker fx:id="dpPreferredDate" layoutX="30.0" layoutY="262.0" prefHeight="26.0" prefWidth="250.0" promptText="Choose date" />
+      <Label layoutX="30.0" layoutY="300.0" text="Preferred Time Slot:" />
+      <ComboBox fx:id="cbPreferredTime" layoutX="30.0" layoutY="322.0" prefHeight="26.0" prefWidth="250.0" promptText="Select time slot" />
+      <CheckBox fx:id="cbUrgentPickup" layoutX="30.0" layoutY="365.0" mnemonicParsing="false" text="Urgent pickup required" />
+      <CheckBox fx:id="cbConfirmTerms" layoutX="30.0" layoutY="395.0" mnemonicParsing="false" text="Confirm waste quantity is accurate" />
+      <Button fx:id="btnSubmitRequest" layoutX="30.0" layoutY="435.0" mnemonicParsing="false" onAction="#onSubmitRequestAction" prefHeight="30.0" prefWidth="120.0" text="Submit Request" />
+      <Button fx:id="btnClearForm" layoutX="160.0" layoutY="435.0" mnemonicParsing="false" onAction="#onClearFormAction" prefHeight="30.0" prefWidth="120.0" text="Reset Form" />
+      <Label fx:id="lblStatusMessage" layoutX="30.0" layoutY="485.0" prefHeight="20.0" prefWidth="250.0" />
+      <Label layoutX="315.0" layoutY="60.0" text="Confirmation &amp; Details:" />
+      <TextArea fx:id="taConfirmation" editable="false" layoutX="315.0" layoutY="82.0" prefHeight="130.0" prefWidth="415.0" wrapText="true" />
+      <Label layoutX="315.0" layoutY="225.0" text="Submitted Requests:" />
+      <TableView fx:id="tvRecentRequests" layoutX="315.0" layoutY="248.0" prefHeight="215.0" prefWidth="415.0">
+        <columns>
+          <TableColumn fx:id="colRequestId" prefWidth="85.0" text="Request ID" />
+          <TableColumn fx:id="colAddress" prefWidth="100.0" text="Address" />
+          <TableColumn fx:id="colWasteType" prefWidth="85.0" text="Waste Type" />
+          <TableColumn fx:id="colQuantity" prefWidth="65.0" text="Qty (Tons)" />
+          <TableColumn fx:id="colStatus" prefWidth="80.0" text="Status" />
+        </columns>
+      </TableView>
+      <Button fx:id="btnRefreshRequests" layoutX="315.0" layoutY="475.0" mnemonicParsing="false" onAction="#onRefreshRequestsAction" prefHeight="30.0" prefWidth="150.0" text="Refresh Requests" />
+   </children>
+</AnchorPane>
