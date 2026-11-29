@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.wastemanagement.mahhi.U2DashboardController">
+   <children>
+      <Label layoutX="202.0" layoutY="61.0" prefHeight="46.0" prefWidth="215.0" text="Maintenance Manager Dashboard">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button layoutX="222.0" layoutY="157.0" mnemonicParsing="false" onAction="#createMaintenanceRecordButtonOA" prefHeight="26.0" prefWidth="174.0" text="Create Maintenance Record" />
+   </children>
+</AnchorPane>
