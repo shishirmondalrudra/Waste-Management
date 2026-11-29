@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="560.0" prefWidth="760.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.wastemanagement.incomingwasteController">
+   <children>
+      <Label layoutX="30.0" layoutY="20.0" text="Incoming Waste Management" />
+      <Label layoutX="30.0" layoutY="60.0" text="Truck ID / License Plate:" />
+      <TextField fx:id="tfTruckId" layoutX="30.0" layoutY="82.0" prefHeight="26.0" prefWidth="250.0" promptText="e.g. TRK-8821" />
+      <Label layoutX="30.0" layoutY="120.0" text="Waste Type:" />
+      <ComboBox fx:id="cbIncomingWasteType" layoutX="30.0" layoutY="142.0" prefHeight="26.0" prefWidth="250.0" promptText="Select waste type" />
+      <Label layoutX="30.0" layoutY="180.0" text="Waste Quantity (Tons):" />
+      <TextField fx:id="tfIncomingWasteQuantity" layoutX="30.0" layoutY="202.0" prefHeight="26.0" prefWidth="250.0" promptText="Enter weight in tons" />
+      <Label layoutX="30.0" layoutY="240.0" text="Arrival Date:" />
+      <DatePicker fx:id="dpArrivalDate" layoutX="30.0" layoutY="262.0" prefHeight="26.0" prefWidth="250.0" promptText="Today's date" />
+      <CheckBox fx:id="cbWeighbridgeVerified" layoutX="30.0" layoutY="305.0" mnemonicParsing="false" text="Weighbridge weight verified" />
+      <Button fx:id="btnRecordWaste" layoutX="30.0" layoutY="340.0" mnemonicParsing="false" onAction="#onRecordWasteAction" prefHeight="30.0" prefWidth="120.0" text="Record Waste" />
+      <Button fx:id="btnClearForm" layoutX="160.0" layoutY="340.0" mnemonicParsing="false" onAction="#onClearFormAction" prefHeight="30.0" prefWidth="120.0" text="Clear Form" />
+      <Label fx:id="lblRecordStatus" layoutX="30.0" layoutY="380.0" prefHeight="20.0" prefWidth="250.0" />
+      <Label layoutX="30.0" layoutY="405.0" text="Latest Recorded Information:" />
+      <TextArea fx:id="taRecordedWasteInfo" editable="false" layoutX="30.0" layoutY="425.0" prefHeight="110.0" prefWidth="250.0" wrapText="true" />
+      <Label layoutX="315.0" layoutY="60.0" text="Today's Incoming Waste Records:" />
+      <TableView fx:id="tvIncomingRecords" layoutX="315.0" layoutY="82.0" prefHeight="370.0" prefWidth="415.0">
+        <columns>
+          <TableColumn fx:id="colRecordId" prefWidth="85.0" text="Record ID" />
+          <TableColumn fx:id="colTruckId" prefWidth="95.0" text="Truck ID" />
+          <TableColumn fx:id="colWasteType" prefWidth="85.0" text="Waste Type" />
+          <TableColumn fx:id="colQuantity" prefWidth="65.0" text="Qty (Tons)" />
+          <TableColumn fx:id="colArrivalTime" prefWidth="85.0" text="Arrival Time" />
+        </columns>
+      </TableView>
+      <Label layoutX="315.0" layoutY="465.0" text="Today's Total Incoming Waste (Tons):" />
+      <TextField fx:id="tfTotalTodayWaste" editable="false" layoutX="315.0" layoutY="488.0" prefHeight="26.0" prefWidth="200.0" />
+      <Button fx:id="btnCheckTodayWaste" layoutX="530.0" layoutY="488.0" mnemonicParsing="false" onAction="#onCheckTodayWasteAction" prefHeight="26.0" prefWidth="200.0" text="Refresh Today's Records" />
+   </children>
+</AnchorPane>
