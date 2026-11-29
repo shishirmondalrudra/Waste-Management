@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      spacing="20"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.wastemanagement.reham_2330814.ui.SupervisorDashboardController">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Label text="Waste Collection Supervisor Dashboard"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label text="Welcome, Supervisor"/>
+
+    <GridPane alignment="CENTER"
+              hgap="15"
+              vgap="15">
+
+        <Button text="View Collection Schedule"
+                onAction="#openCollectionSchedule"
+                GridPane.columnIndex="0"
+                GridPane.rowIndex="0"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Manage Teams"
+                onAction="#manageTeams"
+                GridPane.columnIndex="1"
+                GridPane.rowIndex="0"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Assign Collection Routes"
+                onAction="#assignRoutes"
+                GridPane.columnIndex="0"
+                GridPane.rowIndex="1"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Assign Tasks"
+                onAction="#assignTasks"
+                GridPane.columnIndex="1"
+                GridPane.rowIndex="1"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Monitor Vehicles"
+                onAction="#monitorVehicles"
+                GridPane.columnIndex="0"
+                GridPane.rowIndex="2"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Update Collection Status"
+                onAction="#updateCollectionStatus"
+                GridPane.columnIndex="1"
+                GridPane.rowIndex="2"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Manage Complaints"
+                onAction="#manageComplaints"
+                GridPane.columnIndex="0"
+                GridPane.rowIndex="3"
+                prefWidth="220"
+                prefHeight="50"/>
+
+        <Button text="Generate Report"
+                onAction="#generateReport"
+                GridPane.columnIndex="1"
+                GridPane.rowIndex="3"
+                prefWidth="220"
+                prefHeight="50"/>
+
+    </GridPane>
+
+</VBox>

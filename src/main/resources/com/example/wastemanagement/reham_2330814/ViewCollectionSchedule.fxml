@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.wastemanagement.reham_2330814.ui.ViewCollectionScheduleController"
+            prefHeight="500">
+
+    <top>
+        <VBox alignment="CENTER" spacing="10">
+            <padding>
+                <Insets top="20" bottom="15"/>
+            </padding>
+            <Label text="Waste Collection Schedule"
+                   style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="scheduleTable">
+            <columns>
+                <TableColumn fx:id="collectionIdColumn"
+                             text="Collection ID" prefWidth="110"/>
+                <TableColumn fx:id="areaColumn"
+                             text="Area" prefWidth="110"/>
+                <TableColumn fx:id="dateColumn"
+                             text="Date" prefWidth="110"/>
+                <TableColumn fx:id="timeColumn"
+                             text="Time" prefWidth="100"/>
+                <TableColumn fx:id="teamColumn"
+                             text="Team" prefWidth="100"/>
+                <TableColumn fx:id="statusColumn"
+                             text="Status" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <HBox alignment="CENTER"
+              spacing="20">
+
+            <padding>
+                <Insets top="15" bottom="20"/>
+            </padding>
+
+            <Button text="Add Schedule"
+                    onAction="#addSchedule"
+                    prefWidth="150"
+                    prefHeight="40"/>
+
+            <Button text="Back"
+                    onAction="#goBack"
+                    prefWidth="150"
+                    prefHeight="40"/>
+
+        </HBox>
+    </bottom>
+
+</BorderPane>

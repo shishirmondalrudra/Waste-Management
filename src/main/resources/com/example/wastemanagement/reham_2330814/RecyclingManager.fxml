@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      spacing="20"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.wastemanagement.reham_2330814.ui.RecyclingManagerController">
+
+    <padding>
+        <Insets top="30" right="30" bottom="30" left="30"/>
+    </padding>
+
+    <Label text="Recycling Center Manager Dashboard"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <Label text="Welcome, Recycling Manager"/>
+
+    <GridPane alignment="CENTER" hgap="15" vgap="15">
+
+        <Button text="View Recycling Requests"
+                onAction="#viewRecyclingRequests"
+                GridPane.columnIndex="0" GridPane.rowIndex="0"
+                prefWidth="230" prefHeight="50"/>
+
+        <Button text="Manage Inventory"
+                onAction="#manageInventory"
+                GridPane.columnIndex="1" GridPane.rowIndex="0"
+                prefWidth="230" prefHeight="50"/>
+
+        <Button text="Update Recycling Status"
+                onAction="#updateRecyclingStatus"
+                GridPane.columnIndex="0" GridPane.rowIndex="1"
+                prefWidth="230" prefHeight="50"/>
+
+        <Button text="Generate Recycling Report"
+                onAction="#generateRecyclingReport"
+                GridPane.columnIndex="1" GridPane.rowIndex="1"
+                prefWidth="230" prefHeight="50"/>
+
+    </GridPane>
+
+    <Button text="Logout"
+            onAction="#handleLogout"
+            prefWidth="150"
+            prefHeight="40"/>
+
+</VBox>
